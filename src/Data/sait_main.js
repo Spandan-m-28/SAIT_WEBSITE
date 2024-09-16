@@ -166,7 +166,7 @@ const data = [
   {
     Name: "Vidyadhar Dinde",
     Board: "Main",
-    Position: "Programming Expert",
+    Position: "Programming Expert and Art designer",
     Photo:
       "https://res.cloudinary.com/du3cgjere/image/upload/v1693624879/sait%20images/Vidyadhar_dhinde_maqujm.jpg",
     LinkedInProfile: "https://www.linkedin.com/in/vidyadhar-dinde-447371252/",
@@ -202,7 +202,7 @@ const data = [
   {
     Name: "Shreyash Pawar",
     Board: "Main",
-    Position: "Public Relation Officer",
+    Position: "Public Relation Officer and Treasurer",
     Photo:
         "https://res.cloudinary.com/dk9fzvliu/image/upload/v1726411837/ShreyashPawar_umkfyc.jpg",
     LinkedInProfile: "https://www.linkedin.com/in/shreyash-pawar-386486249",
@@ -237,7 +237,7 @@ const data = [
   {
     Name: "Tamnna Malgave",
     Board: "Main",
-    Position: "Art designer and Editor ",
+    Position: "Art designer",
     Photo:
       "https://res.cloudinary.com/dk9fzvliu/image/upload/v1726408959/TamannaMalgave_lcewex.jpg",
     LinkedInProfile: "https://www.linkedin.com/in/tamnna-malgave-a23461299",
@@ -245,16 +245,6 @@ const data = [
     InstagramProfile: "-",
   },
 
-  {
-    Name: "Vidyadhar Dinde",
-    Board: "Main",
-    Position: "Art designer and Editor ",
-    Photo:
-      "https://res.cloudinary.com/du3cgjere/image/upload/v1693624879/sait%20images/Vidyadhar_dhinde_maqujm.jpg",
-    LinkedInProfile: "https://www.linkedin.com/in/vidyadhar-dinde-447371252/",
-    GitHubProfile: "https://github.com/vidyadhardinde001",
-    InstagramProfile: "https://www.instagram.com/_vidyadhar_d/",
-  },
 
   {
     Name: "Aryan Babar",
@@ -266,22 +256,10 @@ const data = [
     GitHubProfile: "https://github.com/Aaryalegend",
     InstagramProfile: "https://www.instagram.com/aryanbabar5796",
   },
-
-  {
-    Name: "Shreyash Pawar",
-    Board: "Main",
-    Position: "Art designer and Editor",
-    Photo:
-        "https://res.cloudinary.com/dk9fzvliu/image/upload/v1726411837/ShreyashPawar_umkfyc.jpg",
-    LinkedInProfile: "https://www.linkedin.com/in/shreyash-pawar-386486249",
-    GitHubProfile: "https://github.com/Ssp63",
-    InstagramProfile: "https://www.instagram.com/s.s.p_63/?hl=en",
-  },
-
   {
     Name: "Gaurav Gokhale",
     Board: "Main",
-    Position: "Art designer and Editor",
+    Position: "Resource Manager",
     Photo:
       "https://res.cloudinary.com/dk9fzvliu/image/upload/v1726409111/GauravGokhale_nwtdin.jpg",
     LinkedInProfile: "https://www.linkedin.com/in/gauravgokhale07/",

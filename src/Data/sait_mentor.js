@@ -1,5 +1,25 @@
 const data = [
   {
+    Name: "Aaditya Khot",
+    Board: "Mentor",
+    Position: "Mentor",
+    Photo:
+      "https://res.cloudinary.com/dmeicehn2/image/upload/v1726995789/IMG_20240723_145343_-_Aaditya_Khot_lc2bog.jpg",
+    LinkedInProfile: "https://www.linkedin.com/in/aaditya-khot-111672229?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    GitHubProfile: "https://github.com/aadityafour7",
+    InstagramProfile: "https://www.instagram.com/aaditya._.47?igsh=MWR3ZGdpaDR1eWd6eA==",
+  },
+  {
+    Name: "Vedant Vedpathak",
+    Board: "Mentor",
+    Position: "Mentor",
+    Photo:
+      "https://res.cloudinary.com/dmeicehn2/image/upload/v1726995794/DSC_6845_-_0053_Vedant_Vedpathak_dwriph.jpg",
+    LinkedInProfile: "https://www.linkedin.com/in/vedant-vedpathak-b54384229/",
+    GitHubProfile: "https://github.com/vedantv3",
+    InstagramProfile: "https://www.instagram.com/_vedantv3_/",
+  },
+  {
     Name: "Himanshu Mude",
     Board: "Mentor",
     Position: "Mentor",
@@ -29,16 +49,7 @@ const data = [
     GitHubProfile: "http://github.com/2002mahesh",
     InstagramProfile: "https://www.instagram.com/45_stylish_star?igsh=MWVhMm15bHU1dzhnbA==",
   },
-  {
-    Name: "Vedant Vedpathak",
-    Board: "Mentor",
-    Position: "Mentor",
-    Photo:
-      "https://res.cloudinary.com/dmeicehn2/image/upload/v1726995794/DSC_6845_-_0053_Vedant_Vedpathak_dwriph.jpg",
-    LinkedInProfile: "https://www.linkedin.com/in/vedant-vedpathak-b54384229/",
-    GitHubProfile: "https://github.com/vedantv3",
-    InstagramProfile: "https://www.instagram.com/_vedantv3_/",
-  },
+  
   {
     Name: "Kalash Patil",
     Board: "Mentor",
@@ -50,16 +61,7 @@ const data = [
     InstagramProfile:
       "https://www.instagram.com/kalash.patil33",
   },
-  {
-    Name: "Aaditya Khot",
-    Board: "Mentor",
-    Position: "Mentor",
-    Photo:
-      "https://res.cloudinary.com/dmeicehn2/image/upload/v1726995789/IMG_20240723_145343_-_Aaditya_Khot_lc2bog.jpg",
-    LinkedInProfile: "https://www.linkedin.com/in/aaditya-khot-111672229?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-    GitHubProfile: "https://github.com/aadityafour7",
-    InstagramProfile: "https://www.instagram.com/aaditya._.47?igsh=MWR3ZGdpaDR1eWd6eA==",
-  },
+  
   {
     Name: "Mitali Patil",
     Board: "Mentor",

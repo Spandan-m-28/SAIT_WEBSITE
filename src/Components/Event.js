@@ -35,11 +35,11 @@ const Event = forwardRef((props, ref) => {
               </div>
               <div className="knowMore">
                 <Link
-                  to={"/"}
+                  to={"https://techfusion.wcesait.org/"}
                   className="bg-[#288CEF] w-[130px] h-[40px] px-3 py-2 text-white font-semibold rounded-lg cursor-pointer"
                   target="_blank"
                 >
-                  Coming Soon
+                  Visit
                 </Link>
               </div>
             </div>

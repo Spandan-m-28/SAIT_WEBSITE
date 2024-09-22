@@ -1,7 +1,7 @@
 const events = [
   {
     poster_url:
-      "https://res.cloudinary.com/dptdrzycj/image/upload/v1704451330/WhatsApp_Image_2024-01-05_at_16.10.16_nznspe.jpg",
+      "https://res.cloudinary.com/dldrjl92a/image/upload/v1726997814/TechFusion_2k24_dkuqfr.jpg",
 
     event_name: "TECHFUSION 2k24",
 

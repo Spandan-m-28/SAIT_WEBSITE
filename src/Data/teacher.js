@@ -12,7 +12,7 @@ const data = [
   {
     name: "Prof. M.G. Rathi",
     position: "Staff Advsior",
-    photo: "",
+    photo: "https://res.cloudinary.com/dldrjl92a/image/upload/v1726997703/Rathi_Sir_sr2j48.png",
   },
 ];
 

@@ -2,9 +2,7 @@
   "name": "top-courses",
   "version": "0.1.0",
   "private": true,
-  "engines": {
-    "node": "18.x"
-  },
+ "engines": { "node": "22.x" },
   "dependencies": {
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^13.4.0",
@@ -47,3 +45,4 @@
     "tailwindcss": "^3.2.7"
   }
 }
+

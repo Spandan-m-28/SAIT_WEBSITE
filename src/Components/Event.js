@@ -28,14 +28,14 @@ const Event = forwardRef((props, ref) => {
               <div className="font-bold text-2xl gtext my-2 text-center">
                 {event.event_name}
               </div>
-              <div>
-                <p className="text-gray-100 text-sm mb-4 description">
-                  {event.description.substring(0, 240) + " ..."}
+              <div className="text-center">
+                <p className="text-gray-100 text-sm mb-4 description mx-auto">
+                  {event.description.substring(0, 240)}
                 </p>
               </div>
               <div className="knowMore">
                 <Link
-                  to={"https://techfusion.wcesait.org/"}
+                  to={"https://techfusion2k25.wcesait.in/"}
                   className="bg-[#288CEF] w-[130px] h-[40px] px-3 py-2 text-white font-semibold rounded-lg cursor-pointer"
                   target="_blank"
                 >
